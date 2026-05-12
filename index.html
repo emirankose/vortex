@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VORTEX Modeli — Yazılım geliştirme sürecinde döngüsel ilerleme, geri bildirim ve sürekli iyileştirme.">
+  <title>VORTEX Modeli | Yazılım Geliştirme Süreci</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" data-scroll aria-label="Ana sayfa">VORTEX</a>
+      <nav class="nav" aria-label="Ana menü">
+        <a href="#nedir">Nedir?</a>
+        <a href="#asamalar">Aşamalar</a>
+        <a href="#neden">Neden?</a>
+        <a href="#metafor">Metafor</a>
+        <a href="#karsilastirma">Karşılaştırma</a>
+      </nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menüyü aç">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#nedir">Nedir?</a>
+      <a href="#asamalar">Aşamalar</a>
+      <a href="#neden">Neden?</a>
+      <a href="#metafor">Metafor</a>
+      <a href="#karsilastirma">Karşılaştırma</a>
+      <a href="#sonuc">Sonuç</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-badge reveal">Yazılım Geliştirme Modeli</p>
+        <h1 class="hero-title reveal reveal-delay-1">VORTEX Modeli</h1>
+        <p class="hero-subtitle reveal reveal-delay-2">Yazılım Geliştirme Sürecinde Döngüsel İlerleme</p>
+        <p class="hero-desc reveal reveal-delay-2">
+          VORTEX, yazılım geliştirmeyi tek seferlik bir çizgi değil; sürekli dönen, merkeze geri bildirim toplayan ve her turda sistemi güçlendiren bir girdap olarak ele alır. Adaptasyon, kalite ve kullanıcı odaklılık modelin kalbinde yer alır.
+        </p>
+        <div class="hero-actions reveal reveal-delay-3">
+          <a href="#nedir" class="btn btn-primary" data-scroll>Modeli İncele</a>
+          <a href="#asamalar" class="btn btn-outline" data-scroll>Aşamaları Gör</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. VORTEX Nedir? -->
+    <section class="section section-nedir" id="nedir">
+      <div class="container">
+        <h2 class="section-title reveal">VORTEX Nedir?</h2>
+        <div class="glass card-nedir reveal">
+          <p>
+            VORTEX modeli, yazılım geliştirme sürecinde <strong>planlama</strong>, <strong>geliştirme</strong>, <strong>test</strong>, <strong>uygulama</strong> ile <strong>bakım ve destek</strong> aşamalarını birbirinden kopuk adımlar yerine <em>döngüsel</em> bir bütün içinde konumlandırır. Her aşama bir sonrakini besler; çıktılar ve öğrenilenler tekrar planlama ve analize akar.
+          </p>
+          <p>
+            <strong>Girdap metaforu</strong> şunu vurgular: süreçteki “enerji” — gereksinimler, kod, test sonuçları, kullanıcı geri bildirimi — merkeze, yani sistemin omurgasına ve önceliklere çekilir. Böylece iyileştirme tek noktada toplanmaz; tüm katmanlarda hissedilir ve <strong>sürekli iyileşen</strong>, stabil bir geliştirme ritmi oluşur.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Aşamalar -->
+    <section class="section section-stages" id="asamalar">
+      <div class="container">
+        <h2 class="section-title reveal">Aşamalar</h2>
+        <p class="section-lead reveal">Modelin temel halkaları; her biri bir sonraki tur için veri ve deneyim üretir.</p>
+        <div class="stages-grid">
+          <article class="stage-card reveal" data-stage="1">
+            <span class="stage-num">01</span>
+            <h3>Planlama ve Analiz</h3>
+            <p>Sistem gereksinimleri ve kullanıcı ihtiyaçları belirlenir. Risk analizi ve önceliklendirme yapılır.</p>
+          </article>
+          <article class="stage-card reveal" data-stage="2">
+            <span class="stage-num">02</span>
+            <h3>Geliştirme</h3>
+            <p>Kodlama, modül geliştirme, entegrasyon ve ara testler yapılır.</p>
+          </article>
+          <article class="stage-card reveal" data-stage="3">
+            <span class="stage-num">03</span>
+            <h3>Test Etme</h3>
+            <p>Teknik testler ve kullanıcı testleri yapılır. Hatalar tespit edilip düzeltilir.</p>
+          </article>
+          <article class="stage-card reveal" data-stage="4">
+            <span class="stage-num">04</span>
+            <h3>Uygulama</h3>
+            <p>Sistem canlıya alınır. Performans gözlemi yapılır ve kullanıcı deneyimi ölçülür.</p>
+          </article>
+          <article class="stage-card reveal" data-stage="5">
+            <span class="stage-num">05</span>
+            <h3>Bakım ve Destek</h3>
+            <p>Sistem performansı izlenir, optimizasyon yapılır, geri bildirimler toplanır ve sonraki iterasyona aktarılır.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Neden VORTEX? -->
+    <section class="section section-why" id="neden">
+      <div class="container">
+        <h2 class="section-title reveal">Neden VORTEX?</h2>
+        <ul class="why-list">
+          <li class="why-item reveal"><span class="why-icon" aria-hidden="true">◉</span> <strong>Döngüsel yapı</strong> — Planlama’dan bakıma uzanan kapalı bir halka; her turda öğrenme birikir.</li>
+          <li class="why-item reveal"><span class="why-icon" aria-hidden="true">↺</span> <strong>Sürekli geri bildirim</strong> — Ölçüm ve dinleme sürece yayılır, kararlar güncel veriye dayanır.</li>
+          <li class="why-item reveal"><span class="why-icon" aria-hidden="true">⚡</span> <strong>Riskleri erken fark etme</strong> — Analiz ve test katmanları riski üretim öncesine çeker.</li>
+          <li class="why-item reveal"><span class="why-icon" aria-hidden="true">◎</span> <strong>Kullanıcı odaklı geliştirme</strong> — İhtiyaçlar başta tanımlanır, canlıda ölçülür, bakımda tekrar merkeze alınır.</li>
+          <li class="why-item reveal"><span class="why-icon" aria-hidden="true">◇</span> <strong>Sürdürülebilir yazılım süreci</strong> — Bakım ve destek, bir sonraki VORTEX turunun planlama girdisidir.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Görsel Metafor -->
+    <section class="section section-metafor" id="metafor">
+      <div class="container">
+        <h2 class="section-title reveal">Girdap Metaforu</h2>
+        <p class="section-lead reveal">Merkezde dönen spiral; çevrede aşamalar — enerji ve geri bildirim merkeze akar.</p>
+        <div class="vortex-stage reveal" aria-label="Animasyonlu girdap ve aşamalar">
+          <div class="vortex-orbit">
+            <span class="orbit-label orbit-1">Planlama</span>
+            <span class="orbit-label orbit-2">Geliştirme</span>
+            <span class="orbit-label orbit-3">Test</span>
+            <span class="orbit-label orbit-4">Uygulama</span>
+            <span class="orbit-label orbit-5">Bakım</span>
+          </div>
+          <div class="vortex-core" id="vortexCore">
+            <div class="spiral spiral-1"></div>
+            <div class="spiral spiral-2"></div>
+            <div class="spiral spiral-3"></div>
+            <div class="vortex-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Karşılaştırma -->
+    <section class="section section-compare" id="karsilastirma">
+      <div class="container">
+        <h2 class="section-title reveal">Geleneksel Model vs VORTEX</h2>
+        <div class="table-wrap glass reveal">
+          <table class="compare-table">
+            <caption class="visually-hidden">Geleneksel ve VORTEX model karşılaştırması</caption>
+            <thead>
+              <tr>
+                <th scope="col">Özellik</th>
+                <th scope="col">Geleneksel Model</th>
+                <th scope="col">VORTEX Modeli</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Süreç yapısı</th>
+                <td>Doğrusal süreç</td>
+                <td class="highlight">Döngüsel süreç</td>
+              </tr>
+              <tr>
+                <th scope="row">Geri bildirim</th>
+                <td>Geç geri bildirim</td>
+                <td class="highlight">Sürekli geri bildirim</td>
+              </tr>
+              <tr>
+                <th scope="row">Test</th>
+                <td>Sonradan test</td>
+                <td class="highlight">Sürece yayılmış test</td>
+              </tr>
+              <tr>
+                <th scope="row">Yapı</th>
+                <td>Katı yapı</td>
+                <td class="highlight">Esnek ve adaptif yapı</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Sonuç -->
+    <section class="section section-outro" id="sonuc">
+      <div class="container">
+        <h2 class="section-title reveal">Sonuç</h2>
+        <div class="glass outro-card reveal">
+          <p>
+            VORTEX modeli, yazılım projelerinde <strong>sürekli iyileştirme</strong> kültürünü somut aşamalara bağlar. Kalite kontrolü yalnızca bir “test aşamasına” sıkışmaz; planlamadan bakıma kadar her halkada tekrarlanır. Kullanıcı memnuniyeti, ölçülen deneyim ve toplanan geri bildirimle beslenir ve bir sonraki döngünün planlamasına döner.
+          </p>
+          <p class="outro-cta">
+            <a href="#hero" class="btn btn-primary" data-scroll>Yukarı Dön</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> VORTEX Modeli tanıtım sayfası. Türkçe içerik — eğitim amaçlı.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
